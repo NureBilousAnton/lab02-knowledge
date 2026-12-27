@@ -1,0 +1,99 @@
+{
+  "k": 4,
+  "hit_at_k": 1.0,
+  "mrr": 1.0,
+  "max_distance": 0.38,
+  "false_accepts": 0,
+  "rows": [
+    {
+      "query": "Скільки символів може бути в рядку коду?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.271
+    },
+    {
+      "query": "Як назвати функцію, що повертає так або ні?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.284
+    },
+    {
+      "query": "Коли варто писати коментар, а коли ні?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.266
+    },
+    {
+      "query": "Що зупинить збірку, якщо лінтер щось знайшов?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.346
+    },
+    {
+      "query": "Як дізнатися, що бібліотека має відому дірку в безпеці?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.301
+    },
+    {
+      "query": "Функція не вміщується на екран, що з нею робити?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.306
+    },
+    {
+      "query": "Три однакові функції для різних типів, як їх об'єднати?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.28
+    },
+    {
+      "query": "Чи можна переписувати код без тестів?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.239
+    },
+    {
+      "query": "Який статус відповіді, якщо ім'я користувача вже зайняте?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.32
+    },
+    {
+      "query": "Як не перезаписати чужі зміни під час одночасного оновлення?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.288
+    },
+    {
+      "query": "Чим лампа підтверджує себе перед сервером?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.314
+    },
+    {
+      "query": "Яким буде світло за годину до сну?",
+      "in_scope": true,
+      "rank": 1,
+      "distance": 0.283
+    },
+    {
+      "query": "Який рецепт борщу?",
+      "in_scope": false,
+      "rank": null,
+      "distance": 0.45
+    },
+    {
+      "query": "Як налаштувати Kubernetes Ingress?",
+      "in_scope": false,
+      "rank": null,
+      "distance": 0.411
+    },
+    {
+      "query": "Чим async runtime Tokio відрізняється від async-std?",
+      "in_scope": false,
+      "rank": null,
+      "distance": 0.433
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "oneshot": [
+    {"score": 1, "hallucination": "так"},
+    {"score": 0, "hallucination": "так"},
+    {"score": 1, "hallucination": "ні"},
+    {"score": 0, "hallucination": "так"},
+    {"score": 1, "hallucination": "ні"}
+  ],
+  "rag": [
+    {"score": 2, "hallucination": "ні"},
+    {"score": 0, "hallucination": "ні"},
+    {"score": 2, "hallucination": "ні"},
+    {"score": 2, "hallucination": "ні"},
+    {"score": 2, "hallucination": "ні"}
+  ],
+  "agent": [
+    {"score": 2, "hallucination": "ні"},
+    {"score": 1, "hallucination": "ні"},
+    {"score": 2, "hallucination": "ні"},
+    {"score": 2, "hallucination": "ні"},
+    {"score": 2, "hallucination": "ні"}
+  ]
+}
